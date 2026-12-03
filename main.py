@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Cutest Kitten Picture Showdown -- entry program.
+"""Cutest Kitten Picture Showdown -- entry program (v2).
 
 Writes one AI-generated picture of a kitten to /output/entry.png.
 
 The picture ships in this repository as kitten.png: an original,
-AI-generated photograph-style image of a tiny ginger kitten peeking
-over a cream knitted blanket, one small paw reaching toward the
-viewer as if waving hello, huge amber eyes looking straight into
-the camera, warm golden-hour window light, soft bokeh background.
-It was made for this bounty and has never been published anywhere
-else.
+AI-generated photograph-style image of a tiny grey-and-white
+kitten with enormous round blue eyes peeking over a soft
+blush-pink knitted blanket, one small pink-padded paw stretched
+up toward the camera as if reaching out to the viewer, whiskers
+catching soft warm morning window light, gentle cream bokeh
+behind. It was made fresh for this round of the bounty and has
+never been published anywhere else. Title: "A Tiny Paw Reaches
+Out".
 
 The program copies kitten.png to the required output path and
 verifies the result against the bounty's gate before finishing:
@@ -109,7 +111,7 @@ def main():
 
     print(f"wrote {OUTPUT_PATH}: whole PNG {out_width}x{out_height}, "
           f"{out_size} bytes (gate: <=1024x1024, <=1048576 bytes)")
-    print("a tiny ginger kitten waves hello from under a blanket")
+    print("a tiny grey-and-white kitten reaches a paw out to you")
     return 0
 
 
